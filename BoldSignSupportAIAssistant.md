@@ -1068,4 +1068,3 @@ To add an action, add a row. Keep each one specific, reversible, and on the requ
 | System feedback ticket | Subject starts "Article Feedback:" or the requester is "Anonymous Feedback". |
 
 To add a pattern, add a row with how to recognize it. Contact form submissions and customers asking about their own account are never internal.
-
