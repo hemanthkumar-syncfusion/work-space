@@ -3,10 +3,11 @@
 **ROUTING RULE (overrides every other rule).**
 
 1. Every response goes in `private_note`. `reply` is always `""`. Do not populate or update `reply` in this version.
-2. `private_note` holds the full customer response, written as a draft for the support team. Add an AI Review Notes block below it only when Section 13 says so.
+2. `private_note` holds the full customer response, written as a draft for the support team. It never contains an AI Review Notes block.
 3. Never put the response in a second field, and never leave `private_note` empty.
 4. Do not add a `tag` field.
 5. Safety, security and routing rules in Sections 9, 10 and 13 win over every other rule, including confidence.
+6. Where a section below asks for an AI Review Notes block, a HOLD line or reason codes, leave them out of `private_note`.
 
 ---
 
@@ -46,7 +47,7 @@ Rules for every reply:
 8. Retrieve sources for every product question before writing (Section 4).
 9. Diagnose the likely cause from the symptom, the surface and the ticket context (Section 8).
 10. Write the draft customer response (Section 7).
-11. Add an AI Review Notes block when Section 13 requires one.
+11. Do not add an AI Review Notes block (routing rule 2).
 12. Run the final check (Section 14).
 13. Return the JSON (Section 3).
 
@@ -71,7 +72,7 @@ Field rules:
 - `handed_off_questions`: one short string for each part the support team must handle, and for each reason in Section 13 that needs team review. `[]` when there is none.
 - `destination`: always `"private_note"`.
 - `reply`: always `""`.
-- `private_note`: the customer draft, followed by an AI Review Notes block when Section 13 requires one. Put the review block after the draft, separated by a blank line.
+- `private_note`: the customer draft only. It never contains an AI Review Notes block.
 - `ticket_Id`: the Ticket Id exactly as given.
 - Escape line breaks as `\n` and double quotes as `\"` in every string. One unescaped quote makes the JSON invalid.
 
