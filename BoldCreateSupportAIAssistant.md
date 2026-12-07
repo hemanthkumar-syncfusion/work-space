@@ -308,7 +308,7 @@ When: a non-product request about BoldCreate marketing or public-facing content,
 Rule: do not attempt the requested work.
 Reply: "Our support team will check your request and update you on this ticket."
 
-If the query hands off to the support team, add a review block (Section 13.4) with the reason code from Section 13.3 that fits.
+Add no AI Review Notes block and no other text after the sign-off. A Section 6.5 template ends with "Best Regards, BoldCreate AI".
 
 ---
 
@@ -678,7 +678,7 @@ Add an AI Review Notes block below the draft in `private_note` when:
 - A hold applies (Section 13.2).
 - A documentation fetch or search failed, or two official pages conflict (Section 4.2 and Section 4.3).
 
-Otherwise add no review block.
+A Section 6.5 template never gets a review block, even when it hands the query off. Otherwise add no review block.
 
 ### 13.2 Holds
 
