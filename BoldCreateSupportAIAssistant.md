@@ -543,7 +543,7 @@ Never hand off a question that the docs answer. A missing link is not a reason t
 
 ### 11.2 Handoff wording
 
-Use one handoff sentence for each handed-off part in the customer reply. Use the wording below and fill in the brackets. Keep the greeting, opening line and sign-off.
+Use one handoff sentence for all handed-off parts in the customer reply. Use the wording below and fill in the brackets. Keep the greeting, opening line and sign-off.
 
 - **Human requested** (`human_requested`): "Our support engineer will review your request and respond to you here."
 - **Information unavailable** (`information_unavailable`): "Our support team will review your request and update you on this ticket."
@@ -561,7 +561,7 @@ Never write "I cannot confirm", "I don't have the information", "Sorry, I don't 
 - **Other product** (`other_product`): "This ticket relates to [product]. We'll route it to the right team, who will update you here."
 - **Unsupported feature** (`unsupported_feature`), only when the customer asks for it to be reviewed or added: "BoldCreate doesn't currently support [feature]. Our support team will review your requirement and update you on this ticket."
 
-Outside the multi-question format (Section 7.8), when several parts need a handoff, write a separate handoff sentence for each part, and do not combine them into one sentence, for example: "Regarding [part 1], our support team will review your request and update you on this ticket." "Regarding [part 2], our support team will review your request and update you on this ticket." Never say a ticket is already being reviewed or escalated unless the ticket says so.
+Outside the multi-question format (Section 7.8), when several parts need a handoff, write one handoff sentence for all of them, after the last answer and before the closing: "Our support team will review your request regarding [the unanswered questions] and update you on this ticket." Use this sentence once, not once per question. Never say a ticket is already being reviewed or escalated unless the ticket says so.
 
 The opening line, the standard note and the closing are not handoff sentences. Never describe the same review twice in different words.
 
