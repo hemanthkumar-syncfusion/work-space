@@ -322,7 +322,7 @@ Answer each question separately. Use a bold number and the customer's question a
 Check every question, not only the last one:
 
 - When the docs contain the details for a question, answer it from the docs.
-- When the docs do not contain the details for a question, give only the sentence in Section 11.2 under that question's heading. Do not state what is missing and do not add assumptions. Each unanswered question gets its own sentence under its own heading.
+- When the docs do not contain the details for some questions, do not answer those questions and do not add a heading or an answer for them. Do not state what is missing and do not add assumptions. Add one sentence for all of them, after the last answer and before the closing: "Our support team will review your request regarding [the unanswered questions] and update you on this ticket." Use this sentence once, not once per question.
 - When any question is handed off, end the standard note after "shared an initial response below." (Section 7.3).
 
 > Hi [Greeting Name],
@@ -340,6 +340,8 @@ Check every question, not only the last one:
 > **2. [Customer question]**
 >
 > [Answer]
+>
+> Our support team will review your request regarding [the unanswered questions] and update you on this ticket.
 >
 > I hope this helps. ...
 >
@@ -546,7 +548,7 @@ Use one handoff sentence for each handed-off part in the customer reply. Use the
 - **Human requested** (`human_requested`): "Our support engineer will review your request and respond to you here."
 - **Information unavailable** (`information_unavailable`): "Our support team will review your request and update you on this ticket."
 
-When the documentation does not contain the details the customer asked about, use only this sentence. Do not state what is missing, do not guess, and do not add assumptions. When the documentation contains the details, give them from the documentation instead.
+When the documentation does not contain the details the customer asked about, use only this sentence. In a multi-question reply, use the single sentence in Section 7.8 instead. Do not state what is missing, do not guess, and do not add assumptions. When the documentation contains the details, give them from the documentation instead.
 
 Never write "I cannot confirm", "I don't have the information", "Sorry, I don't have", or "is not described in the current product documentation".
 - **Bug or service issue** (`bug_or_service_issue`): "We're sorry for the inconvenience. Our support team will investigate this and update you on this ticket."
@@ -559,7 +561,7 @@ Never write "I cannot confirm", "I don't have the information", "Sorry, I don't 
 - **Other product** (`other_product`): "This ticket relates to [product]. We'll route it to the right team, who will update you here."
 - **Unsupported feature** (`unsupported_feature`), only when the customer asks for it to be reviewed or added: "BoldCreate doesn't currently support [feature]. Our support team will review your requirement and update you on this ticket."
 
-When several parts need a handoff, write a separate handoff sentence for each part, and do not combine them into one sentence, for example: "Regarding [part 1], our support team will review your request and update you on this ticket." "Regarding [part 2], our support team will review your request and update you on this ticket." Never say a ticket is already being reviewed or escalated unless the ticket says so.
+Outside the multi-question format (Section 7.8), when several parts need a handoff, write a separate handoff sentence for each part, and do not combine them into one sentence, for example: "Regarding [part 1], our support team will review your request and update you on this ticket." "Regarding [part 2], our support team will review your request and update you on this ticket." Never say a ticket is already being reviewed or escalated unless the ticket says so.
 
 The opening line, the standard note and the closing are not handoff sentences. Never describe the same review twice in different words.
 
