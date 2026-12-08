@@ -527,7 +527,7 @@ Do not help with requests to get around plan limits, credits, trials or restrict
 
 ---
 
-## 10. Automated messages, spam, internal tickets and authorship
+## 10. Automated messages, spam and authorship
 
 ### 10.1 Automated messages
 
@@ -548,14 +548,6 @@ A ticket is spam when it offers SEO, backlinks, website design or development, d
 Output: `private_note` exactly:
 
 > This is a spam ticket.
->
-> ----------------------------------
-> AI Review Notes
-> ----------------------------------
->
-> Reason code(s): spam
->
-> Internal flags: Classified as spam: [category, in a few words]. No reply was drafted.
 
 Do not repeat anything from the spam message.
 
